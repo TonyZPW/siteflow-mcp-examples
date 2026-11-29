@@ -1,6 +1,6 @@
 # SiteFlow UK — Remote MCP Server & Examples
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/tonyzpw/siteflow-mcp-examples)](https://m8ven.ai/mcp/tonyzpw/siteflow-mcp-examples?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tonyzpw-siteflow-mcp-examples-3wexkq)](https://m8ven.ai/mcp/tonyzpw-siteflow-mcp-examples-3wexkq?s=readme)
 [![mcptry](https://mcptry.com/badge/vip.siteflow/uk-commercial-location.svg)](https://mcptry.com/servers/vip.siteflow/uk-commercial-location)
 [![Glama Connector](https://img.shields.io/badge/Glama-Verified%20Connector-16a34a)](https://glama.ai/mcp/connectors/vip.siteflow/site-flow-uk)
 [![Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-1f6f66)](https://siteflow.vip/docs)
