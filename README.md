@@ -14,7 +14,7 @@ Give **Claude**, **ChatGPT**, **Cursor**, **Claude Code**, **VS Code**, or your 
 
 - **Live Remote MCP Endpoint (Streamable HTTP):** `https://siteflow.vip/mcp` *(public `initialize` & `tools/list` discovery; OAuth 2.1 / Bearer required for `tools/call`)*
 - **Free 7-Day Sandbox Key (15 calls/day · No Card):** https://siteflow.vip/docs#free-trial
-- **Verified MCP Directories:** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=vip.siteflow) (`vip.siteflow/uk-commercial-location@1.0.1`) · [Glama](https://glama.ai/mcp/connectors/vip.siteflow/uk-commercial-location) · [MCPTRY](https://mcptry.com/servers/vip.siteflow/uk-commercial-location)
+- **Verified MCP Directories:** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=vip.siteflow) (`vip.siteflow/uk-commercial-location@1.0.1`) · [Glama](https://glama.ai/mcp/connectors/vip.siteflow/uk-commercial-location) · [MCPTRY](https://mcptry.com/servers/vip.siteflow/uk-commercial-location) · [LobeHub](https://lobehub.com/mcp/tonyzpw-siteflow-mcp-examples)
 - **OAuth 2.1 Protected Resource Metadata (RFC 9728):** `https://siteflow.vip/.well-known/oauth-protected-resource`
 - **OAuth 2.1 Authorization Server Metadata (RFC 8414):** `https://siteflow.vip/.well-known/oauth-authorization-server`
 - **Interactive Map (Free Preview):** https://siteflow.vip/people
