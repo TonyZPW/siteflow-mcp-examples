@@ -1,6 +1,6 @@
 # SiteFlow UK — Remote MCP Server & Examples
 
-[![M8ven Score](https://m8ven.ai/badge/mcp/tonyzpw-siteflow-mcp-examples-3wexkq?v=1f7e5d0fae3d852c9343e3b173c41853)](https://m8ven.ai/mcp/tonyzpw-siteflow-mcp-examples-3wexkq?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tonyzpw/siteflow-mcp-examples)](https://m8ven.ai/mcp/tonyzpw/siteflow-mcp-examples?s=readme)
 [![mcptry](https://mcptry.com/badge/vip.siteflow/uk-commercial-location.svg)](https://mcptry.com/servers/vip.siteflow/uk-commercial-location)
 [![Glama Connector](https://img.shields.io/badge/Glama-Verified%20Connector-16a34a)](https://glama.ai/mcp/connectors/vip.siteflow/uk-commercial-location)
 [![Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-1f6f66)](https://siteflow.vip/docs)
@@ -113,6 +113,24 @@ python3 examples/mcp_client.py
 
 # Node.js 18+ (built-in fetch)
 node examples/mcp_client.mjs
+```
+
+---
+
+## Tests
+
+Run the dependency-free repository checks:
+
+```bash
+python3 -m unittest discover -s tests -v
+node --check examples/mcp_client.mjs
+```
+
+To exercise all eight tools against the live service, explicitly opt in with an Access Key. This consumes eight API calls and creates one temporary report:
+
+```bash
+SITEFLOW_RUN_LIVE_TESTS=1 SITEFLOW_API_KEY="YOUR_SITEFLOW_API_KEY" \
+  python3 -m unittest discover -s tests -v
 ```
 
 ---
